@@ -1,5 +1,5 @@
 <p align="center">
-<img width="500" height="500" alt="theai" src="https://github.com/user-attachments/assets/eeb2491b-34c0-4bf5-84e0-7a3cfa0f36af" />
+ <img width="500" height="500" alt="WinOptmizer" src="https://github.com/user-attachments/assets/cf1edc7d-303d-48e0-9f95-505ab7b9f237" />
 </p>
 
 #  Win-Optimizer — Windows Audit & Optimization
