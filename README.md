@@ -11,7 +11,7 @@ A native, single-file Windows tool to see what your PC is really doing and clean
 ![Windows](https://img.shields.io/badge/Windows_10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-CI-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ---
-[![Version](https://img.shields.io/badge/Version-v0.0.17-blue?style=for-the-badge&logo=github)](https://github.com/iwebbo/Win-Optimizer/releases/tag/v0.0.17)
+[![Version](https://img.shields.io/badge/Version-v0.0.19-blue?style=for-the-badge&logo=github)](https://github.com/iwebbo/Win-Optimizer/releases/tag/v0.0.19)
 [![Reference](https://img.shields.io/badge/Reference-aecoding.local-ff8800?style=for-the-badge)](https://iwebbo.github.io/products/win-optimizer.html)
 ---
 
